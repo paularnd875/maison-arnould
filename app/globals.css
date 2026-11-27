@@ -750,3 +750,8 @@ html[data-age='ok'] .agegate { display: none; }
 .contact__wrap .form { max-width: none; margin-top: 8px; }
 @media (max-width: 900px) { .contact__wrap { grid-template-columns: 1fr; } }
 .carnet__bloc .carnet span.carnet__note { margin-top: 4px; }
+
+/* ——— Effet toile : les bords effilochés sont dans les images, on les montre en entier ——— */
+.fader, .prep__img, .step__img, .simples__photo, .essai__img { background: transparent !important; }
+.fader img, .prep__img img, .essai__img img { object-fit: contain !important; }
+.simples__video { object-fit: contain !important; }

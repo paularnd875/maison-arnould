@@ -84,15 +84,15 @@ const planches = [
       {
         n: 'i.',
         variants: {
-          verveine: { t: 'cueillir', d: "Quand l'été s'annonce, puis quand l'automne hésite, à l'heure où la lumière du soir dore les feuilles. La verveine se laisse prendre la première ; la menthe suit.", img: '/images/mains-feuilles.jpg', alt: 'Une main plongée dans les feuilles fraîchement cueillies' },
-          citron: { t: 'râper', d: "Le citron garde son âme dans sa peau. On la lui prend à fleur d'écorce, d'un geste qui ne s'apprend qu'à force de saisons.", img: '/images/raper-citrons.jpg', alt: 'Zestes de citron sur la râpe' },
+          verveine: { t: 'cueillir', d: "Quand l'été s'annonce, puis quand l'automne hésite, à l'heure où la lumière du soir dore les feuilles. La verveine se laisse prendre la première ; la menthe suit.", img: '/images/mains-feuilles-toile.jpg', alt: 'Une main plongée dans les feuilles fraîchement cueillies' },
+          citron: { t: 'râper', d: "Le citron garde son âme dans sa peau. On la lui prend à fleur d'écorce, d'un geste qui ne s'apprend qu'à force de saisons.", img: '/images/raper-citrons-toile.jpg', alt: 'Zestes de citron sur la râpe' },
         },
       },
       {
         n: 'ii.',
         variants: {
-          verveine: { t: 'macérer', d: "Les feuilles s'abandonnent à l'alcool, à l'abri de la lumière. Jour après jour, elles lui confient leur parfum, comme on livre un secret.", img: '/images/mise-en-bouteille.jpg', alt: "Feuilles de verveine plongées dans l'alcool" },
-          citron: { t: 'macérer', d: "Les zestes s'abandonnent à l'alcool, à l'abri de la lumière. Lentement, ils lui cèdent leur parfum, et cet or qu'ils avaient volé au soleil.", img: '/images/maceration-zestes.jpg', alt: "Zestes de citron en macération, d'un jaune profond" },
+          verveine: { t: 'macérer', d: "Les feuilles s'abandonnent à l'alcool, à l'abri de la lumière. Jour après jour, elles lui confient leur parfum, comme on livre un secret.", img: '/images/mise-en-bouteille-toile.jpg', alt: "Feuilles de verveine plongées dans l'alcool" },
+          citron: { t: 'macérer', d: "Les zestes s'abandonnent à l'alcool, à l'abri de la lumière. Lentement, ils lui cèdent leur parfum, et cet or qu'ils avaient volé au soleil.", img: '/images/maceration-zestes-toile.jpg', alt: "Zestes de citron en macération, d'un jaune profond" },
         },
       },
     ],
@@ -104,23 +104,23 @@ const planches = [
       {
         n: 'iii.',
         variants: {
-          verveine: { t: 'filtrer', d: "Le linge garde les feuilles, pâles et vidées de tout ce qu'elles avaient à dire, et ne laisse perler que leur essence.", img: '/images/filtrage-verveine.jpg', alt: 'La liqueur filtrée au travers du linge' },
-          citron: { t: 'filtrer', d: "Le linge garde les zestes, pâlis et vidés de tout ce qu'ils avaient à dire, et ne laisse perler que leur essence.", img: '/images/filtrage-zestes-v2.jpg', alt: 'Les zestes pressés dans le linge' },
+          verveine: { t: 'filtrer', d: "Le linge garde les feuilles, pâles et vidées de tout ce qu'elles avaient à dire, et ne laisse perler que leur essence.", img: '/images/filtrage-verveine-toile.jpg', alt: 'La liqueur filtrée au travers du linge' },
+          citron: { t: 'filtrer', d: "Le linge garde les zestes, pâlis et vidés de tout ce qu'ils avaient à dire, et ne laisse perler que leur essence.", img: '/images/filtrage-zestes-v2-toile.jpg', alt: 'Les zestes pressés dans le linge' },
         },
       },
-      { n: 'iv.', t: 'soutirer', d: 'Par un simple tuyau, la liqueur passe de dame-jeanne en dame-jeanne, sans hâte, comme on change de demeure.', img: '/images/soutirage.jpg', alt: 'Le tuyau de soutirage plongé dans la dame-jeanne en osier' },
+      { n: 'iv.', t: 'soutirer', d: 'Par un simple tuyau, la liqueur passe de dame-jeanne en dame-jeanne, sans hâte, comme on change de demeure.', img: '/images/soutirage-toile.jpg', alt: 'Le tuyau de soutirage plongé dans la dame-jeanne en osier' },
     ],
   },
   {
     num: 'III',
     titre: 'le sucre et le silence',
     steps: [
-      { n: 'v.', t: 'sucrer', d: "L'eau et les cristaux de sucre s'unissent en un sirop incolore, parfois agrémenté d'un filet de miel de sapin, récolté à Craponne-sur-Arzon. Versé dans la liqueur, il sublime l'alcool, en arrondit les angles et en apaise le feu.", img: '/images/sirop-zoom.jpg', alt: 'Le sirop de sucre versé en filet clair' },
+      { n: 'v.', t: 'sucrer', d: "L'eau et les cristaux de sucre s'unissent en un sirop incolore, parfois agrémenté d'un filet de miel de sapin, récolté à Craponne-sur-Arzon. Versé dans la liqueur, il sublime l'alcool, en arrondit les angles et en apaise le feu.", img: '/images/sirop-zoom-toile.jpg', alt: 'Le sirop de sucre versé en filet clair' },
       {
         n: 'vi.',
         variants: {
-          verveine: { t: 'mettre en bouteille', d: 'Chaque bouteille est remplie à la main, puis laissée au repos : le temps achève ce que le jardin, lui, a commencé.', img: '/images/bouteille-couchant.jpg', alt: 'Une bouteille de liqueur verte levée vers le soleil couchant' },
-          citron: { t: 'mettre en bouteille', d: 'Chaque bouteille est remplie à la main, puis laissée au repos : le temps achève ce que le jardin, lui, a commencé.', img: '/images/bouteille-couchant-citron.jpg', alt: 'Une bouteille de liqueur de citron levée vers le soleil couchant' },
+          verveine: { t: 'mettre en bouteille', d: 'Chaque bouteille est remplie à la main, puis laissée au repos : le temps achève ce que le jardin, lui, a commencé.', img: '/images/bouteille-couchant-toile.jpg', alt: 'Une bouteille de liqueur verte levée vers le soleil couchant' },
+          citron: { t: 'mettre en bouteille', d: 'Chaque bouteille est remplie à la main, puis laissée au repos : le temps achève ce que le jardin, lui, a commencé.', img: '/images/bouteille-couchant-citron-toile.jpg', alt: 'Une bouteille de liqueur de citron levée vers le soleil couchant' },
         },
       },
     ],
@@ -128,9 +128,9 @@ const planches = [
 ];
 
 const essais = [
-  { n: '01', name: 'verveine jaune', latin: 'Aloysia citrodora', d: 'Plus douce et plus ronde, à la manière des liqueurs jaunes des monastères.', img: '/images/verveine-jaune-bidon4.jpg' },
-  { n: '02', name: 'citron verveiné', latin: 'Citrus limon · Aloysia citrodora', d: 'Des zestes gorgés du soleil de Corse, rafraîchis par la verveine du jardin.', img: '/images/feuilles-zestes.jpg' },
-  { n: '03', name: 'verveine des ruches', latin: 'Aloysia citrodora · miel de sapin', d: 'Un miel de sapin des hauteurs de Craponne s’y glisse en secret : il lui prête un voile d’ambre, et la verveine y prend comme un accent de sous-bois.', img: '/images/verveine-ruches.jpg' },
+  { n: '01', name: 'verveine jaune', latin: 'Aloysia citrodora', d: 'Plus douce et plus ronde, à la manière des liqueurs jaunes des monastères.', img: '/images/verveine-jaune-bidon4-toile.jpg' },
+  { n: '02', name: 'citron verveiné', latin: 'Citrus limon · Aloysia citrodora', d: 'Des zestes gorgés du soleil de Corse, rafraîchis par la verveine du jardin.', img: '/images/feuilles-zestes-toile.jpg' },
+  { n: '03', name: 'verveine des ruches', latin: 'Aloysia citrodora · miel de sapin', d: 'Un miel de sapin des hauteurs de Craponne s’y glisse en secret : il lui prête un voile d’ambre, et la verveine y prend comme un accent de sous-bois.', img: '/images/verveine-ruches-toile.jpg' },
 ];
 
 const carnet = [
@@ -190,7 +190,7 @@ export default function Home() {
           </div>
           <figure className="hero__media">
             <div className="fader">
-              <Image src="/images/goulot-v5.jpg" alt="Zestes de citron et feuilles de verveine, vus par le goulot" fill priority sizes="(max-width: 900px) 100vw, 440px" />
+              <Image src="/images/goulot-v5-toile.jpg" alt="Zestes de citron et feuilles de verveine, vus par le goulot" fill priority sizes="(max-width: 900px) 100vw, 440px" />
             </div>
             <figcaption>éch. n° 02 · <i>Citrus limon</i> &amp; <i>Aloysia citrodora</i></figcaption>
           </figure>
@@ -271,7 +271,7 @@ export default function Home() {
               <p className="simples__small">Des essais en petites séries, numérotés ; certains ne connaîtront qu'une saison, comme les fleurs qui les ont faits.</p>
             </div>
             <figure className="simples__photo">
-              <video className="simples__video" src="/videos/labo-gouttes-v5.mp4" poster="/videos/labo-gouttes-v5.jpg" autoPlay muted loop playsInline preload="metadata" aria-label="Gouttes de liqueur verte qui tombent au fond du verre" />
+              <video className="simples__video" src="/videos/labo-gouttes-toile.mp4" poster="/videos/labo-gouttes-toile.jpg" autoPlay muted loop playsInline preload="metadata" aria-label="Gouttes de liqueur verte qui tombent au fond du verre" />
             </figure>
           </div>
 
