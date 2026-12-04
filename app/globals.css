@@ -755,3 +755,12 @@ html[data-age='ok'] .agegate { display: none; }
 .fader, .prep__img, .step__img, .simples__photo, .essai__img { background: transparent !important; }
 .fader img, .prep__img img, .essai__img img { object-fit: contain !important; }
 .simples__video { object-fit: contain !important; }
+
+/* vidéo du labo : bords effilochés découpés par un masque transparent, le vrai fond de page apparaît autour */
+.simples__photo { aspect-ratio: 800 / 1032 !important; background: transparent !important; }
+.simples__video {
+  object-fit: fill !important;
+  -webkit-mask-image: url(/videos/labo-gouttes-masque.png); mask-image: url(/videos/labo-gouttes-masque.png);
+  -webkit-mask-size: 100% 100%; mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+}

@@ -271,7 +271,7 @@ export default function Home() {
               <p className="simples__small">Des essais en petites séries, numérotés ; certains ne connaîtront qu'une saison, comme les fleurs qui les ont faits.</p>
             </div>
             <figure className="simples__photo">
-              <video className="simples__video" src="/videos/labo-gouttes-toile.mp4" poster="/videos/labo-gouttes-toile.jpg" autoPlay muted loop playsInline preload="metadata" aria-label="Gouttes de liqueur verte qui tombent au fond du verre" />
+              <video className="simples__video" src="/videos/labo-gouttes-toile-v2.mp4" poster="/videos/labo-gouttes-toile-v2.jpg" autoPlay muted loop playsInline preload="metadata" aria-label="Gouttes de liqueur verte qui tombent au fond du verre" />
             </figure>
           </div>
 
